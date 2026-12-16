@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-211308-66CB-FinitelyManySingleNewPrimePowerExceptions",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "94a308fbb55206d886a917a834aa7642ad85b899743eff5da6f8d09726d1bffa",
+      "source": {
+        "revision": "6a545b0eac27ced65fbd1dfee5cc946fcd147549",
+        "path": "README.md",
+        "sha256": "979cbec84977648ea21bc3e2c1b043e26c464aab7ccd6eaf93d8b20eb02a5d23",
+        "authors": [
+          "Paul Erdős",
+          "John L. Selfridge"
+        ],
+        "locator": "Printed p. 429, the first clause after the definition of the maximum for full prime-power factors.",
+        "prior_credit": "Erdős and Selfridge posed the question in the 1967 paper. Kenta Kitamura proved finiteness over all natural numbers in Lean in 2026. This implies the positive-integer statement."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is the set $\\{n\\ge 1:V_1(n)=1\\}$ finite? Kenta Kitamura proved finiteness over all natural numbers in Lean.",
+          "title": "Finiteness of the single-new-prime-power exceptions among positive starting integers",
+          "value": "This expresses the positive-integer question with the exact prime-power threshold and links it to the finite-exception proof."
+        },
+        "zh": {
+          "statement": "集合 $\\{n\\ge 1:V_1(n)=1\\}$ 是否有限？Kenta Kitamura 在 Lean 中证明了全体自然数上的例外集有限。",
+          "title": "新出现完整素数幂因子数最大值为一的起点是否只有有限多个",
+          "value": "这个命题保留原问的正整数定义域与完整素数幂的严格阈值，并指向已有的有限性证明。"
+        }
+      }
+    }
+  }
 }
